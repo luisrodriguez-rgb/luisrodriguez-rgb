@@ -1,4 +1,4 @@
-### `01 // TELEMETRÍA DE CONTRIBUCIONES & AUTOMATIZACIÓN`
+  ### `01 // TELEMETRÍA DE CONTRIBUCIONES & AUTOMATIZACIÓN`
 <img alt="@luisrodriguez-rgb by Portafil" src="https://perfila-lr.vercel.app/api/header/luisrodriguez-rgb.svg?theme=ink&lang=es" width="100%">
 
 <p align="center">
@@ -23,7 +23,7 @@
 ```diff
 + [EN PRODUCCIÓN] Escalado de ecosistema visual Sketion (Workspace app & Diagram Design Engine).
 + [EN PRODUCCIÓN] Portafil: motor de identidad visual para perfiles de GitHub (SVG, juegos, estudio y GitHub Action).
-+ [ACTIVO]        Modelado de motores deterministas y sistemas de evaluación de arquitecturas (AXIS / MCDA).
++ [ACTIVO]        Modelado de motores deterministas y/o sistemas de evaluación de arquitecturas (AXIS / MCDA).
 ! [EN CURSO]      Profundización en Arquitectura de Software, DevOps, Cloud Computing e IA aplicada.
 > [ABIERTOS]      Colaboraciones en proyectos Open Source, retos de producto SaaS y consultoría técnica.
 ```
